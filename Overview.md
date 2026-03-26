@@ -10,7 +10,7 @@ DB Entity
 
 <img width="784" height="634" alt="Screenshot 2026-03-25 at 6 53 47 PM" src="https://github.com/user-attachments/assets/955f6830-d221-4929-9511-16ee1f19f5d2" />
 
-Product Entity
+### Product Entity
 
 
 product_id(number)
@@ -44,7 +44,7 @@ user_id (Number)
 
 
 
-User
+### User
 
 
 user_id(Number)
@@ -69,7 +69,7 @@ admin(String)
 
 
 
-Message
+### Message
 
 
 sender_id (Number)
@@ -86,7 +86,7 @@ content (String)
 
 
 
-Favourite Entity
+### Favourite Entity
 
 
 product_id (Number)

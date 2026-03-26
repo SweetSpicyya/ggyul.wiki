@@ -12,7 +12,19 @@ DB Entity
 
 
 ***
-### User
+Product Entity
+product_id(number). 
+city (String). 
+street_name (String)   
+street_number (Number)   
+product_qulity (Number) (0: Best / 1: Normal / 2: Low)   
+sell_free (Boolean)   
+year_buy (Number)   
+price (Number)   
+date_avaliable (Date)   
+user_id (Number) 
+
+User
 user_id(Number)
 email (String)
 password (String)
@@ -20,7 +32,7 @@ first_name (String)
 last_name (String)
 birthd_date (Date)
 
-### Message
+Message
 sender_id (Number)
 receiver_id (Number)
 creation_time (Date)
@@ -29,4 +41,5 @@ content (String)
 Favourite Entity
 product_id (Number) 
 user_id (Number) 
+
 

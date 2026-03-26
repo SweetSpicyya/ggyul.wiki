@@ -12,7 +12,16 @@ DB Entity
 
 
 Product Entity
-product_id(number) city (String) street_name (String) street_number (Number) product_qulity (Number) (0: Best / 1: Normal / 2: Low) sell_free (Boolean) year_buy (Number) price (Number) date_avaliable (Date) user_id (Number) 
+product_id(number) 
+city (String) 
+street_name (String) 
+street_number (Number) 
+product_qulity (Number) (0: Best / 1: Normal / 2: Low) 
+sell_free (Boolean) 
+year_buy (Number) 
+price (Number) 
+date_avaliable (Date) 
+user_id (Number) 
 
 User
 user_id(Number)

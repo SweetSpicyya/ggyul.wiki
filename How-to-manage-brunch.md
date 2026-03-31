@@ -4,11 +4,11 @@
 
 main <br>
 dev <br>
-dev/issue-name <br>
+feature/issue-name <br>
 . <br> 
 . <br>
 . <br>
 
-1. 큰 이슈 단위로 dev/issue-name 브랜치 생성
+1. 큰 이슈 단위로 feature/issue-name 브랜치 생성
 2. 각 issue 개발 완료 시 dev brunch로 PR
-3. 다음 brunch 생성 시 dev에서 새로 따기
+3. 다음 brunch 생성 시 dev 브랜치 최신상태 유지 후 새로 따기

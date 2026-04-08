@@ -72,10 +72,12 @@ admin(String)
 ### Message
 
 
-sender_id (Number)
+sender_id (String)
 
 
-receiver_id (Number)
+receiver_id (String)
+
+product_id (String)
 
 
 creation_time (Date)
